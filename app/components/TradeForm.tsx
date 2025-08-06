@@ -88,6 +88,7 @@ export default function TradeForm({ onTradeCreated }: TradeFormProps) {
             setImage(null);
 
             if (onTradeCreated && data[0]) onTradeCreated(data[0]);
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
         } catch (error: any) {
             alert(error.message);
         } finally {

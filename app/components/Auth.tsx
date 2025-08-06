@@ -23,6 +23,7 @@ export default function Auth() {
             if (isSignUp) {
                 alert("Check your email for the login link!");
             }
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
         } catch (error: any) {
             alert(error.error_description || error.message);
         } finally {
